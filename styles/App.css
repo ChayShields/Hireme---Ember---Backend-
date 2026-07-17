@@ -1,0 +1,120 @@
+@media all and (max-width: 1110px) {
+  .dashboard__widgets {
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+.mantine-Tabs-tab {
+  color: var(--mantine-color-dimmed);
+  margin-right: 1.2rem;
+}
+
+.mantine-Tabs-tab:hover {
+  background-color: transparent;
+}
+
+.mantine-Tabs-tab[data-active] {
+  color: white;
+}
+
+.mantine-RichTextEditor-linkEditor .mantine-Button-label {
+  color: white;
+}
+
+.mantine-Avatar-root[data-within-group] {
+  border: 1px solid var(--mantine-color-gray-7);
+}
+
+.mantine-Menu-item[data-hovered] {
+  background-color: var(--mantine-color-dark-8);
+}
+
+.mantine-RichTextEditor-root,
+.mantine-RichTextEditor-toolbar {
+  border: none;
+}
+
+.mantine-RichTextEditor-content {
+  border-radius: 0 0 7px 7px;
+}
+
+.mantine-Tabs-list::before {
+  border-color: transparent !important;
+}
+
+.mantine-Paper-root {
+  background-color: light-dark(var(--mantine-color-white), #151419);
+  border: light-dark(1px solid var(--mantine-color-gray-2), 1px solid #1D1D1D);
+}
+
+.mantine-Modal-content {
+  padding: 0 !important;
+  background-color: var(--mantine-color-dark-8) !important;
+}
+
+.mantine-Pagination-control[data-active] {
+  border: 1px solid var(--mantine-color-primary);
+  background: var(--mantine-color-indigo-1);
+  color: #1D1D1D;
+}
+
+.mantine-Modal-header {
+  background-color: var(--mantine-color-dark-7);
+  padding: 1rem 1.4rem;
+}
+
+@media (max-width: 768px) {
+  .mantine-Modal-body .mantine-Group-root[data-grow] {
+    flex-direction: column;
+  }
+
+  .mantine-Modal-body .mantine-Group-root[data-grow] > * {
+    flex-basis: 100% !important;
+    width: 100%;
+  }
+
+  .mantine-Modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+}
+
+.mantine-InputWrapper-label {
+  margin-bottom: 0.2rem;
+}
+
+.mantine-PasswordInput-input {
+  background-color: light-dark(var(--mantine-color-white), #0F0E12);
+}
+
+.mantine-PasswordInput-input:not(:hover) {
+  border-color: transparent;
+}
+
+body {
+  background-color: var(--mantine-color-dark-8);
+}
+
+a {
+  text-decoration: none;
+  color: unset;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: light-dark(#000, #fff);
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.threeDimensionalShadow {
+  -webkit-box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2), inset 0 0 0 1px rgba(0, 0, 0, 0.1), inset 0 1px rgba(255, 255, 255, 0.2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2), inset 0 0 0 1px rgba(0, 0, 0, 0.1), inset 0 1px rgba(255, 255, 255, 0.2);
+}
